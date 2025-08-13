@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Aula02RH.Models.Enuns;
-
+//arquivo clone da aula02
 namespace Aula02RH.Models
 {
     public class Funcionario
